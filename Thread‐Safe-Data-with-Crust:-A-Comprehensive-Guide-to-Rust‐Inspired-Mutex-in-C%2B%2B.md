@@ -1,6 +1,6 @@
 ## Introduction
 
-The Crust Mutex Library provides thread-safe containers through a simple and intuitive interface, modeled after Rust's `std::sync::Mutex`. It brings Rust's safety-first approach to concurrent programming into C++, allowing you to protect data with various mutex types while maintaining a clean, modern C++ API. Like Rust's implementation, this library focuses on preventing data races by design, ensuring that accessing protected data always requires acquiring a lock first. This tutorial will walk you through the features and usage patterns of the library.
+Crust's `Mutex` provides thread-safe containers through a simple and intuitive interface, modeled after Rust's `std::sync::Mutex`. It brings Rust's safety-first approach to concurrent programming into C++, allowing you to protect data with various mutex types while maintaining a clean, modern C++ API. Like Rust's implementation, this library focuses on preventing data races by design, ensuring that accessing protected data always requires acquiring a lock first. This tutorial will walk you through the features and usage patterns of the library.
 
 ## Table of Contents
 
